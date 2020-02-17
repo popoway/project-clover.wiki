@@ -4,4 +4,6 @@
 ## Goals
 - [ ] submit date and finish time
 ## Dates
-- [ ] add more emoji
+- [x] add more emoji
+## Miscellaneous 
+- [ ] https support
