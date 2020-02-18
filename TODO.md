@@ -7,3 +7,4 @@
 - [x] add more emoji
 ## Miscellaneous 
 - [ ] https support
+- [ ] auth page / sessions
