@@ -1,6 +1,6 @@
 ## Home
-- [ ] two time zones display
-- [ ] frontend validation
+- [x] two time zones display
+- [x] frontend validation
 ## Goals
 - [ ] submit date and finish time
 ## Dates
