@@ -4,6 +4,7 @@
 ## Goals
 - [ ] submit date and finish time
 ## Dates
+- [ ] countdown board
 - [x] add more emoji
 ## Miscellaneous 
 - [ ] https support
