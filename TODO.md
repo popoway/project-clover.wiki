@@ -9,3 +9,4 @@
 ## Miscellaneous 
 - [ ] https support
 - [ ] auth page / sessions
+- [ ] beautify browser uri
