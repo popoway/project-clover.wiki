@@ -1,6 +1,8 @@
 ## Home
 - [x] two time zones display
 - [x] frontend validation
+- [ ] show literal line break
+- [ ] word count as you type
 ## Goals
 - [ ] submit date and finish time
 ## Dates
@@ -9,4 +11,4 @@
 ## Miscellaneous 
 - [ ] https support
 - [ ] auth page / sessions
-- [ ] beautify browser uri
+- [ ] beautify browser uri (mod_rewrite)
