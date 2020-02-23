@@ -1,8 +1,8 @@
 ## Home
+- [ ] word count as you type
 - [x] two time zones display
 - [x] frontend validation
-- [ ] show literal line break
-- [ ] word count as you type
+- [x] show literal line break
 ## Goals
 - [ ] submit date and finish time
 ## Dates
