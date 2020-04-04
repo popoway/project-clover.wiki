@@ -13,3 +13,4 @@
 - [ ] https support
 - [ ] auth page / sessions
 - [ ] beautify browser uri (mod_rewrite)
+- [ ] iOS config file
