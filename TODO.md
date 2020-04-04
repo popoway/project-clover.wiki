@@ -1,5 +1,6 @@
 ## Home
-- [ ] word count as you type
+- [ ] show “sent from” device
+- [x] word count as you type
 - [x] two time zones display
 - [x] frontend validation
 - [x] show literal line break
