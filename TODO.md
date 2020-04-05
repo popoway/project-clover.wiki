@@ -1,4 +1,5 @@
 ## Home
+- [ ] capability to delete sent posts
 - [ ] show “sent from” device
 - [x] word count as you type
 - [x] two time zones display
