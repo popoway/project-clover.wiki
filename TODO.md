@@ -1,5 +1,5 @@
 ## Home
-- [ ] issue[#1](https://github.com/popoway/project-clover/issues/1): Escape half-width quotation marks
+- [x] issue[#1](https://github.com/popoway/project-clover/issues/1): Escape half-width quotation marks
 - [ ] capability to delete sent posts
 - [ ] show “sent from” device
 - [x] word count as you type
