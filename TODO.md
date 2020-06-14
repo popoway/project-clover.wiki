@@ -16,4 +16,4 @@
 - [ ] auth page / sessions
 - [ ] beautify browser uri (mod_rewrite)
 - [x] iOS config file
-- [ ] cache busting via params
+- [x] cache busting via params
