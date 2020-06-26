@@ -15,6 +15,7 @@
 - [ ] capability to add date on GUI
 - [x] add more emoji
 ## Miscellaneous 
+- [ ] push notification
 - [ ] https support
 - [ ] auth page / sessions
 - [ ] beautify browser uri (mod_rewrite)
