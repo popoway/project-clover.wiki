@@ -2,6 +2,7 @@
 - [ ] emoji picker for computer 
 - [ ] capability to delete sent posts
 - [ ] show “sent from” device
+- [ ] paging
 - [x] issue[#1](https://github.com/popoway/project-clover/issues/1): Escape half-width quotation marks
 - [x] word count as you type
 - [x] two time zones display
@@ -17,7 +18,7 @@
 ## Miscellaneous 
 - [ ] push notification
 - [ ] https support
-- [ ] auth page / sessions
 - [ ] beautify browser uri (mod_rewrite)
+- [x] auth page / sessions
 - [x] iOS config file
 - [x] cache busting via params
