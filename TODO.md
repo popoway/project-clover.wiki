@@ -1,8 +1,8 @@
 ## Home
 - [ ] emoji picker for computer 
-- [ ] capability to delete sent posts
 - [ ] show “sent from” device
 - [ ] paging
+- [x] capability to delete sent posts
 - [x] issue[#1](https://github.com/popoway/project-clover/issues/1): Escape half-width quotation marks
 - [x] word count as you type
 - [x] two time zones display
