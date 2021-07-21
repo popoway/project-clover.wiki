@@ -1,7 +1,7 @@
 ## Home
 - [ ] emoji picker for computer 
 - [ ] show “sent from” device
-- [ ] paging
+- [ ] pagination
 - [x] capability to delete sent posts
 - [x] issue[#1](https://github.com/popoway/project-clover/issues/1): Escape half-width quotation marks
 - [x] word count as you type
@@ -16,8 +16,9 @@
 - [ ] capability to add date on GUI
 - [x] add more emoji
 ## Miscellaneous 
+- [ ] migrate to MySQL
 - [ ] push notification
-- [ ] https support
+- [x] https support
 - [ ] beautify browser uri (mod_rewrite)
 - [x] auth page / sessions
 - [x] iOS config file
