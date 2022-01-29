@@ -23,6 +23,7 @@
 -->
 ## Miscellaneous 
 - [ ] beautify browser uri (mod_rewrite)
+- [ ] mfa
 <!-- These are completed TODOs:
 - [x] migrate to MySQL
 - [x] https support
