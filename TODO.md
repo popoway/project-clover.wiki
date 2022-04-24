@@ -14,11 +14,11 @@
 - [x] show literal line break
 -->
 ## Goals
-- [ ] capability to add date on GUI
+- [ ] capability to add goals on GUI
 - [ ] submit date and finish time
 ## Dates
 - [ ] countdown board
-- [ ] capability to add date on GUI
+- [ ] capability to add dates on GUI
 <!-- These are completed TODOs:
 - [x] add more emoji
 -->
