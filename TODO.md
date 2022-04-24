@@ -3,6 +3,7 @@
 - [ ] show “sent from” device
 - [ ] pagination / infinite scrolling
 - [ ] native share API
+- [ ] suppress reloading when textarea is not empty
 <!-- These are completed TODOs:
 - [x] dark mode
 - [x] capability to delete sent posts
