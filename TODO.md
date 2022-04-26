@@ -1,10 +1,11 @@
 ## Home
 - [ ] emoji picker for computer 
 - [ ] show “sent from” device
-- [ ] pagination / infinite scrolling
 - [ ] native share API
 - [ ] suppress reloading when textarea is not empty
+- [ ] comment posts
 <!-- These are completed TODOs:
+- [x] pagination / infinite scrolling
 - [x] dark mode
 - [x] capability to delete sent posts
 - [x] issue[#1](https://github.com/popoway/project-clover/issues/1): Escape half-width quotation marks
@@ -25,6 +26,8 @@
 ## Miscellaneous 
 - [ ] beautify browser uri (mod_rewrite)
 - [ ] mfa
+- [ ] ci/cd pipeline with GitHub Actions
+- [ ] update bootstrap libs
 <!-- These are completed TODOs:
 - [x] migrate to MySQL
 - [x] https support
