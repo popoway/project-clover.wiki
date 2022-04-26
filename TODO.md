@@ -25,9 +25,9 @@
 -->
 ## Miscellaneous 
 - [ ] beautify browser uri (mod_rewrite)
-- [ ] mfa
+- [ ] mfa https://github.com/Spomky-Labs/otphp
 - [ ] ci/cd pipeline with GitHub Actions
-- [ ] update bootstrap libs
+- [ ] update bootstrap libs https://cdnjs.com/libraries/twitter-bootstrap
 <!-- These are completed TODOs:
 - [x] migrate to MySQL
 - [x] https support
