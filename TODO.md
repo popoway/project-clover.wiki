@@ -1,3 +1,5 @@
+Migrating to issue-milestone based TODO tracking. Submit your New feature request in [issues](https://github.com/popoway/project-clover/issues/new/choose) tab.
+
 ## Home
 - [ ] emoji picker for computer 
 - [ ] show “sent from” device
